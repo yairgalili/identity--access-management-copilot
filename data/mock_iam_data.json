@@ -1,0 +1,1092 @@
+{
+  "generated_at": "2025-08-15T10:15:49.373252Z",
+  "users": [
+    {
+      "user_id": "cc28ca4d-6565-4e8e-a247-f754381db365",
+      "name": "Ben Levi",
+      "email": "ben.levi@example.com",
+      "department": "Engineering",
+      "position": "HR Specialist",
+      "employment_start_date": "2022-05-17",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-09-03",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "ae0cd913-de25-4ad9-adc4-e94ea0a6a452"
+      ]
+    },
+    {
+      "user_id": "16cb925c-5474-4482-aeb1-0237289b402e",
+      "name": "Avi Levi",
+      "email": "avi.levi@example.com",
+      "department": "IT",
+      "position": "Finance Manager",
+      "employment_start_date": "2023-11-01",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-08-14",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+      "name": "Yossi Cohen",
+      "email": "yossi.cohen@example.com",
+      "department": "HR",
+      "position": "Sales Rep",
+      "employment_start_date": "2022-11-28",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-07-21",
+      "mfa_status": "enabled",
+      "mfa_method": "totp",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "c88b6774-ed65-4b36-b3be-3bd5195b34fd"
+      ]
+    },
+    {
+      "user_id": "2b34d1da-2e96-49dd-85df-4313ede9be32",
+      "name": "Gal Heim",
+      "email": "gal.heim@example.com",
+      "department": "Sales",
+      "position": "Software Engineer",
+      "employment_start_date": "2025-02-03",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": null,
+      "mfa_status": "enabled",
+      "mfa_method": "totp",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "45764b1d-d132-41a3-aae1-40216ed6322f",
+      "name": "Keren Israeli",
+      "email": "keren.israeli@example.com",
+      "department": "IT",
+      "position": "Senior Engineer",
+      "employment_start_date": "2021-04-04",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-07-06",
+      "mfa_status": "enabled",
+      "mfa_method": "totp",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "f6c80266-d60d-48d5-b03b-51f140a26a06",
+      "name": "Gili Israeli",
+      "email": "gili.israeli@example.com",
+      "department": "HR",
+      "position": "IT Support",
+      "employment_start_date": "2022-12-29",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-08-31",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "64e05b17-5d8d-4f3a-a019-595d5e691491",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "c88b6774-ed65-4b36-b3be-3bd5195b34fd"
+      ]
+    },
+    {
+      "user_id": "1fcd0242-e0a2-43ec-8675-6bb02358cbb0",
+      "name": "Eitan Mizrahi",
+      "email": "eitan.mizrahi@example.com",
+      "department": "Security",
+      "position": "Sales Rep",
+      "employment_start_date": "2022-07-07",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-11-03",
+      "mfa_status": "enabled",
+      "mfa_method": "u2f",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "64e05b17-5d8d-4f3a-a019-595d5e691491",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+      "name": "Eitan Cohen",
+      "email": "eitan.cohen@example.com",
+      "department": "Marketing",
+      "position": "Sales Rep",
+      "employment_start_date": "2022-07-03",
+      "employment_end_date": "2025-08-11",
+      "employment_status": "offboarded",
+      "last_login": "2025-01-06",
+      "mfa_status": "enabled",
+      "mfa_method": "push",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "5e8efcbc-b468-4e5c-ac0b-9afe3dd6c333",
+      "name": "Tal Mizrahi",
+      "email": "tal.mizrahi@example.com",
+      "department": "Sales",
+      "position": "Data Analyst",
+      "employment_start_date": "2022-05-21",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-07-29",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "64e05b17-5d8d-4f3a-a019-595d5e691491",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+      "name": "Tomer Galili",
+      "email": "tomer.galili@example.com",
+      "department": "Security",
+      "position": "Senior Engineer",
+      "employment_start_date": "2025-03-28",
+      "employment_end_date": "2025-08-05",
+      "employment_status": "offboarded",
+      "last_login": null,
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": true,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "8c5aa806-7a34-480e-9b6b-b347992817a5",
+      "name": "Tal Galili",
+      "email": "tal.galili@example.com",
+      "department": "Sales",
+      "position": "Security Analyst",
+      "employment_start_date": "2021-01-24",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": null,
+      "mfa_status": "enabled",
+      "mfa_method": "u2f",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+      "name": "Lior Shapira",
+      "email": "lior.shapira@example.com",
+      "department": "HR",
+      "position": "Marketing Lead",
+      "employment_start_date": "2021-01-07",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-04-03",
+      "mfa_status": "enabled",
+      "mfa_method": "webauthn",
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "c88b6774-ed65-4b36-b3be-3bd5195b34fd"
+      ]
+    },
+    {
+      "user_id": "d3ffd261-87b3-4d11-956b-356b8361e3b3",
+      "name": "Ben Peretz",
+      "email": "ben.peretz@example.com",
+      "department": "IT",
+      "position": "Data Analyst",
+      "employment_start_date": "2023-02-05",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-07-13",
+      "mfa_status": "enabled",
+      "mfa_method": "totp",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+      "name": "Yael Israeli",
+      "email": "yael.israeli@example.com",
+      "department": "Sales",
+      "position": "Finance Manager",
+      "employment_start_date": "2021-04-29",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-07-06",
+      "mfa_status": "disabled",
+      "mfa_method": null,
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "70c2e78c-bf26-4a5f-82c1-304620943f38",
+      "name": "Naama Galili",
+      "email": "naama.galili@example.com",
+      "department": "HR",
+      "position": "Data Analyst",
+      "employment_start_date": "2024-09-13",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-04-02",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "c88b6774-ed65-4b36-b3be-3bd5195b34fd"
+      ]
+    },
+    {
+      "user_id": "7a88ac73-55ea-496a-8512-175d192e10f4",
+      "name": "Hadas Biton",
+      "email": "hadas.biton@example.com",
+      "department": "Sales",
+      "position": "Sales Rep",
+      "employment_start_date": "2024-10-07",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-11-24",
+      "mfa_status": "enabled",
+      "mfa_method": "webauthn",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "bc655edd-3582-4ba3-9959-f59ba51bf57b",
+      "name": "Itai Galili",
+      "email": "itai.galili@example.com",
+      "department": "IT",
+      "position": "Service Account",
+      "employment_start_date": "2022-03-28",
+      "employment_end_date": "2024-10-07",
+      "employment_status": "offboarded",
+      "last_login": null,
+      "mfa_status": "disabled",
+      "mfa_method": null,
+      "is_service_account": true,
+      "account_type": "local",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "47048ea7-2f60-4bd6-af91-37fd4b72502d",
+      "name": "Shira Levi",
+      "email": "shira.levi@example.com",
+      "department": "IT",
+      "position": "HR Specialist",
+      "employment_start_date": "2024-10-02",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-08-10",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "55650cd6-9fb2-4dbe-a949-87bcd8f1f5eb",
+      "name": "Yuval Shapira",
+      "email": "yuval.shapira@example.com",
+      "department": "IT",
+      "position": "Senior Engineer",
+      "employment_start_date": "2021-07-18",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-01-17",
+      "mfa_status": "enabled",
+      "mfa_method": "email",
+      "is_service_account": true,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "67cd5a75-c15a-493a-b35f-76dc68308d11",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "8b324226-5cd5-41da-a610-2c370b872e6a",
+      "name": "Ben Levi",
+      "email": "ben.levi@example.com",
+      "department": "Engineering",
+      "position": "Sales Rep",
+      "employment_start_date": "2025-01-31",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-04-10",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "ae0cd913-de25-4ad9-adc4-e94ea0a6a452"
+      ]
+    },
+    {
+      "user_id": "2d246575-ab57-45eb-b312-e9e0a2255102",
+      "name": "Yossi Eldar",
+      "email": "yossi.eldar@example.com",
+      "department": "IT",
+      "position": "Senior Engineer",
+      "employment_start_date": "2023-06-27",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-06-26",
+      "mfa_status": "disabled",
+      "mfa_method": null,
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+      "name": "Nir Biton",
+      "email": "nir.biton@example.com",
+      "department": "HR",
+      "position": "Sales Rep",
+      "employment_start_date": "2023-09-22",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-07-16",
+      "mfa_status": "enabled",
+      "mfa_method": "totp",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "64e05b17-5d8d-4f3a-a019-595d5e691491",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "c88b6774-ed65-4b36-b3be-3bd5195b34fd"
+      ]
+    },
+    {
+      "user_id": "15520454-eafa-45f4-8f2c-33b63b91a934",
+      "name": "Ron Eldar",
+      "email": "ron.eldar@example.com",
+      "department": "Sales",
+      "position": "Sales Rep",
+      "employment_start_date": "2024-11-27",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2024-11-04",
+      "mfa_status": "enabled",
+      "mfa_method": "push",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "64e05b17-5d8d-4f3a-a019-595d5e691491",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "9f7c3602-8186-4633-b19b-1c145f488d35",
+      "name": "Dana Heim",
+      "email": "dana.heim@example.com",
+      "department": "Engineering",
+      "position": "IT Support",
+      "employment_start_date": "2021-04-28",
+      "employment_end_date": "2023-03-17",
+      "employment_status": "offboarded",
+      "last_login": "2024-03-02",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "dd55b206-31f1-43a1-96b8-2c5cae902871",
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "ae0cd913-de25-4ad9-adc4-e94ea0a6a452"
+      ]
+    },
+    {
+      "user_id": "94b8abeb-51c6-4821-962f-01708e74c602",
+      "name": "Nir Mizrahi",
+      "email": "nir.mizrahi@example.com",
+      "department": "Finance",
+      "position": "Service Account",
+      "employment_start_date": "2021-05-20",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-06-15",
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": true,
+      "account_type": "local",
+      "associated_roles": [
+        "c56600c2-01e1-4792-9e03-f5002bc60888",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "d79e10f6-b319-4a9c-aead-11a3f532ef84"
+      ]
+    },
+    {
+      "user_id": "1a29af2a-1718-4a95-b598-93d1a2a1110c",
+      "name": "Keren Cohen",
+      "email": "keren.cohen@example.com",
+      "department": "Finance",
+      "position": "Sales Rep",
+      "employment_start_date": "2024-09-08",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-04-04",
+      "mfa_status": "enabled",
+      "mfa_method": "email",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "c56600c2-01e1-4792-9e03-f5002bc60888",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "7cbfddd7-d68b-4e7d-b98f-e64cebb10549"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "d79e10f6-b319-4a9c-aead-11a3f532ef84"
+      ]
+    },
+    {
+      "user_id": "2ce296c0-a004-4717-b173-7c8033d05f71",
+      "name": "Tomer Peretz",
+      "email": "tomer.peretz@example.com",
+      "department": "Security",
+      "position": "IT Support",
+      "employment_start_date": "2025-03-20",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": null,
+      "mfa_status": "enabled",
+      "mfa_method": "sms",
+      "is_service_account": false,
+      "account_type": "local",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "dd55b206-31f1-43a1-96b8-2c5cae902871"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c"
+      ]
+    },
+    {
+      "user_id": "46f94483-04d0-4912-b286-7a10ffdf74b9",
+      "name": "Noa Galili",
+      "email": "noa.galili@example.com",
+      "department": "Sales",
+      "position": "Data Analyst",
+      "employment_start_date": "2022-12-16",
+      "employment_end_date": null,
+      "employment_status": "active",
+      "last_login": "2025-02-07",
+      "mfa_status": "enabled",
+      "mfa_method": "push",
+      "is_service_account": false,
+      "account_type": "managed",
+      "associated_roles": [
+        "9927d7cc-abfc-457b-9d3f-be393874d3f4",
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ],
+      "associated_apps": [
+        "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+        "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+        "64e05b17-5d8d-4f3a-a019-595d5e691491"
+      ],
+      "associated_groups": [
+        "26964e7a-9e3c-4e99-9a05-4842828c218c",
+        "4d03f7e6-d546-40a1-ac80-9b27d4b936e7"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "role_id": "a9489ed7-5e80-41b8-847b-cdce6f5129dc",
+      "role_name": "Employee",
+      "description": "Base employee access",
+      "permissions": [
+        "read_internal_wiki"
+      ],
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "16cb925c-5474-4482-aeb1-0237289b402e",
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "2b34d1da-2e96-49dd-85df-4313ede9be32",
+        "45764b1d-d132-41a3-aae1-40216ed6322f",
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "1fcd0242-e0a2-43ec-8675-6bb02358cbb0",
+        "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+        "5e8efcbc-b468-4e5c-ac0b-9afe3dd6c333",
+        "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+        "8c5aa806-7a34-480e-9b6b-b347992817a5",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "d3ffd261-87b3-4d11-956b-356b8361e3b3",
+        "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "7a88ac73-55ea-496a-8512-175d192e10f4",
+        "bc655edd-3582-4ba3-9959-f59ba51bf57b",
+        "47048ea7-2f60-4bd6-af91-37fd4b72502d",
+        "55650cd6-9fb2-4dbe-a949-87bcd8f1f5eb",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "2d246575-ab57-45eb-b312-e9e0a2255102",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+        "15520454-eafa-45f4-8f2c-33b63b91a934",
+        "9f7c3602-8186-4633-b19b-1c145f488d35",
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c",
+        "2ce296c0-a004-4717-b173-7c8033d05f71",
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    },
+    {
+      "role_id": "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03",
+      "role_name": "Engineer",
+      "description": "Engineering access",
+      "permissions": [
+        "repo_read",
+        "ci_trigger",
+        "jira_dev_workflow"
+      ],
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "9f7c3602-8186-4633-b19b-1c145f488d35"
+      ]
+    },
+    {
+      "role_id": "c56600c2-01e1-4792-9e03-f5002bc60888",
+      "role_name": "Finance",
+      "description": "Finance access",
+      "permissions": [
+        "finance_db_read",
+        "erp_access"
+      ],
+      "associated_users": [
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c"
+      ]
+    },
+    {
+      "role_id": "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7",
+      "role_name": "HR",
+      "description": "HR access",
+      "permissions": [
+        "hr_share_read",
+        "payroll_view"
+      ],
+      "associated_users": [
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b"
+      ]
+    },
+    {
+      "role_id": "9927d7cc-abfc-457b-9d3f-be393874d3f4",
+      "role_name": "Admin",
+      "description": "Admin access",
+      "permissions": [
+        "okta_admin",
+        "privileged_shell"
+      ],
+      "associated_users": [
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "application_id": "64e05b17-5d8d-4f3a-a019-595d5e691491",
+      "name": "Jira",
+      "description": "Issue tracking",
+      "auth_mode": "managed",
+      "associated_users": [
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "1fcd0242-e0a2-43ec-8675-6bb02358cbb0",
+        "5e8efcbc-b468-4e5c-ac0b-9afe3dd6c333",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "bc655edd-3582-4ba3-9959-f59ba51bf57b",
+        "55650cd6-9fb2-4dbe-a949-87bcd8f1f5eb",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+        "15520454-eafa-45f4-8f2c-33b63b91a934",
+        "9f7c3602-8186-4633-b19b-1c145f488d35",
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    },
+    {
+      "application_id": "67cd5a75-c15a-493a-b35f-76dc68308d11",
+      "name": "Salesforce",
+      "description": "CRM system",
+      "auth_mode": "managed",
+      "associated_users": [
+        "16cb925c-5474-4482-aeb1-0237289b402e",
+        "2b34d1da-2e96-49dd-85df-4313ede9be32",
+        "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+        "5e8efcbc-b468-4e5c-ac0b-9afe3dd6c333",
+        "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+        "7a88ac73-55ea-496a-8512-175d192e10f4",
+        "47048ea7-2f60-4bd6-af91-37fd4b72502d",
+        "55650cd6-9fb2-4dbe-a949-87bcd8f1f5eb"
+      ]
+    },
+    {
+      "application_id": "f7bcc45c-fcaf-4637-912b-96f3ddd9308b",
+      "name": "GitLab",
+      "description": "Source control",
+      "auth_mode": "managed",
+      "associated_users": [
+        "16cb925c-5474-4482-aeb1-0237289b402e",
+        "2b34d1da-2e96-49dd-85df-4313ede9be32",
+        "45764b1d-d132-41a3-aae1-40216ed6322f",
+        "1fcd0242-e0a2-43ec-8675-6bb02358cbb0",
+        "8c5aa806-7a34-480e-9b6b-b347992817a5",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "d3ffd261-87b3-4d11-956b-356b8361e3b3",
+        "7a88ac73-55ea-496a-8512-175d192e10f4",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "2d246575-ab57-45eb-b312-e9e0a2255102",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "2ce296c0-a004-4717-b173-7c8033d05f71",
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    },
+    {
+      "application_id": "dd55b206-31f1-43a1-96b8-2c5cae902871",
+      "name": "LegacyERP",
+      "description": "Legacy on-prem ERP",
+      "auth_mode": "local",
+      "associated_users": [
+        "45764b1d-d132-41a3-aae1-40216ed6322f",
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "7a88ac73-55ea-496a-8512-175d192e10f4",
+        "bc655edd-3582-4ba3-9959-f59ba51bf57b",
+        "47048ea7-2f60-4bd6-af91-37fd4b72502d",
+        "2d246575-ab57-45eb-b312-e9e0a2255102",
+        "15520454-eafa-45f4-8f2c-33b63b91a934",
+        "9f7c3602-8186-4633-b19b-1c145f488d35",
+        "2ce296c0-a004-4717-b173-7c8033d05f71"
+      ]
+    },
+    {
+      "application_id": "2d270cfe-1181-4a70-b6a4-e44db4e6c255",
+      "name": "TimeTracker",
+      "description": "Timesheets",
+      "auth_mode": "local",
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "2b34d1da-2e96-49dd-85df-4313ede9be32",
+        "45764b1d-d132-41a3-aae1-40216ed6322f",
+        "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+        "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+        "d3ffd261-87b3-4d11-956b-356b8361e3b3",
+        "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+        "2d246575-ab57-45eb-b312-e9e0a2255102",
+        "9f7c3602-8186-4633-b19b-1c145f488d35",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c",
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    },
+    {
+      "application_id": "7cbfddd7-d68b-4e7d-b98f-e64cebb10549",
+      "name": "Okta",
+      "description": "SSO provider",
+      "auth_mode": "managed",
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+        "8c5aa806-7a34-480e-9b6b-b347992817a5",
+        "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+        "15520454-eafa-45f4-8f2c-33b63b91a934",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "26964e7a-9e3c-4e99-9a05-4842828c218c",
+      "name": "All Employees",
+      "description": "Everyone in the company",
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "16cb925c-5474-4482-aeb1-0237289b402e",
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "2b34d1da-2e96-49dd-85df-4313ede9be32",
+        "45764b1d-d132-41a3-aae1-40216ed6322f",
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "1fcd0242-e0a2-43ec-8675-6bb02358cbb0",
+        "a1eaa130-a0aa-46e7-a585-6f1843f1a44d",
+        "5e8efcbc-b468-4e5c-ac0b-9afe3dd6c333",
+        "0c58f8ab-0b3c-48b8-8eab-4e02c4c6a6a8",
+        "8c5aa806-7a34-480e-9b6b-b347992817a5",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "d3ffd261-87b3-4d11-956b-356b8361e3b3",
+        "834d5fdf-4071-4f21-8c0a-9e99f5ff5a69",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "7a88ac73-55ea-496a-8512-175d192e10f4",
+        "bc655edd-3582-4ba3-9959-f59ba51bf57b",
+        "47048ea7-2f60-4bd6-af91-37fd4b72502d",
+        "55650cd6-9fb2-4dbe-a949-87bcd8f1f5eb",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "2d246575-ab57-45eb-b312-e9e0a2255102",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b",
+        "15520454-eafa-45f4-8f2c-33b63b91a934",
+        "9f7c3602-8186-4633-b19b-1c145f488d35",
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c",
+        "2ce296c0-a004-4717-b173-7c8033d05f71",
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    },
+    {
+      "group_id": "ae0cd913-de25-4ad9-adc4-e94ea0a6a452",
+      "name": "Engineers",
+      "description": "Engineering department",
+      "associated_users": [
+        "cc28ca4d-6565-4e8e-a247-f754381db365",
+        "8b324226-5cd5-41da-a610-2c370b872e6a",
+        "9f7c3602-8186-4633-b19b-1c145f488d35"
+      ]
+    },
+    {
+      "group_id": "d79e10f6-b319-4a9c-aead-11a3f532ef84",
+      "name": "Finance Team",
+      "description": "Finance department",
+      "associated_users": [
+        "94b8abeb-51c6-4821-962f-01708e74c602",
+        "1a29af2a-1718-4a95-b598-93d1a2a1110c"
+      ]
+    },
+    {
+      "group_id": "c88b6774-ed65-4b36-b3be-3bd5195b34fd",
+      "name": "HR Team",
+      "description": "HR department",
+      "associated_users": [
+        "7e8d30ff-486c-45c1-b742-6da9a966ab82",
+        "f6c80266-d60d-48d5-b03b-51f140a26a06",
+        "90d7d2a6-185b-4738-a170-8b8a81f7d9ee",
+        "70c2e78c-bf26-4a5f-82c1-304620943f38",
+        "6d39a8ce-5c77-4876-bbe8-364642dadc1b"
+      ]
+    },
+    {
+      "group_id": "4d03f7e6-d546-40a1-ac80-9b27d4b936e7",
+      "name": "Privileged Admins",
+      "description": "Admins with elevated permissions",
+      "associated_users": [
+        "46f94483-04d0-4912-b286-7a10ffdf74b9"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "resource_id": "351d7e19-fc07-426e-9615-48ee416c9fe1",
+      "name": "FinanceDB",
+      "description": "Finance PostgreSQL cluster",
+      "associated_roles": [
+        "c56600c2-01e1-4792-9e03-f5002bc60888"
+      ]
+    },
+    {
+      "resource_id": "f3e54675-d33a-4173-a6dc-6bfcb63f41cb",
+      "name": "HRShare",
+      "description": "HR shared drive",
+      "associated_roles": [
+        "31c33fa2-46fc-4d84-94c7-48e6a0a3e3a7"
+      ]
+    },
+    {
+      "resource_id": "62c38d8f-2491-4188-835f-ab2e29ecde73",
+      "name": "BuildK8s",
+      "description": "Kubernetes build cluster",
+      "associated_roles": [
+        "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03"
+      ]
+    },
+    {
+      "resource_id": "6dad477e-1954-4246-bae7-6ecc105d3f49",
+      "name": "ProdK8s",
+      "description": "Production k8s cluster",
+      "associated_roles": [
+        "7d5a1b58-3376-4f04-a25a-e1b4ae2eac03",
+        "9927d7cc-abfc-457b-9d3f-be393874d3f4"
+      ]
+    },
+    {
+      "resource_id": "c077b3b2-a933-4192-8559-104df295e8f2",
+      "name": "SalesBI",
+      "description": "Sales analytics warehouse",
+      "associated_roles": [
+        "a9489ed7-5e80-41b8-847b-cdce6f5129dc"
+      ]
+    }
+  ],
+  "access_policies": [
+    {
+      "policy_id": "91e341bf-1a73-4b02-8d12-42a017b27ad2",
+      "name": "MFARequired",
+      "description": "All managed apps require MFA",
+      "applies_to": "managed_apps"
+    },
+    {
+      "policy_id": "a6eb2791-b8bb-4c30-8b67-9a77d16a5366",
+      "name": "LeastPrivilege",
+      "description": "Users should only have roles they need",
+      "applies_to": "all"
+    },
+    {
+      "policy_id": "5aa25a97-6448-493c-9159-beb56621aa26",
+      "name": "NoLocalForNewHires",
+      "description": "New hires should not receive local accounts",
+      "applies_to": "new_hires"
+    }
+  ]
+}
